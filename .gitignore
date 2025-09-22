@@ -1,0 +1,36 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments
+.env
+venv/
+env/
+.envrc
+pipenv.lock
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Data (do not commit raw/large data)
+data/raw/
+data/large/
+!data/sample/   # allow a small sample directory
+
+# Models and outputs
+models/
+*.pkl
+*.joblib
+reports/*.html
+reports/*.pdf
+
+# OS
+.DS_Store
+
+# Logs
+*.log
